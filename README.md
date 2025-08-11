@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Miftah!
 
-<!--
-**koceng182/koceng182** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Hobi**: Ngoding sampai lupa waktu  
+🚀 **Fokus**: Membuat aplikasi yang bermanfaat dan memudahkan hidup orang banyak  
+🤝 **Organisasi**: [NgodingSkuyy](https://github.com/ngodingskuyy) — komunitas ngoding bareng yang seru dan produktif  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Languages**: PHP, JavaScript, TypeScript  
+- **Frameworks**: Laravel, Vue.js, Inertia.js  
+- **Tools**: Git, VS Code, Postman, Figma  
+
+---
+
+## 📈 GitHub Stats
+![Miftah's GitHub stats](https://github-readme-stats.vercel.app/api?username=miftah&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=miftah&layout=compact&theme=tokyonight)  
+
+---
+
+## 🌐 Connect with Me
+- 💼 LinkedIn: *(isi link lu di sini)*
+- 📧 Email: *(isi email lu di sini)*
+
+---
+
+> “Ngoding itu kayak hidup, kadang error dulu baru bisa jalan.” 😄
